@@ -1,0 +1,13 @@
+{
+  "/api/opportunity/route": "/api/opportunity",
+  "/api/search/route": "/api/search",
+  "/api/settings/sources/route": "/api/settings/sources",
+  "/_not-found/page": "/_not-found",
+  "/page": "/",
+  "/opportunity/[source]/[id]/page": "/opportunity/[source]/[id]",
+  "/projects/[id]/evaluate/page": "/projects/[id]/evaluate",
+  "/projects/[id]/page": "/projects/[id]",
+  "/settings/page": "/settings",
+  "/projects/[id]/build/page": "/projects/[id]/build",
+  "/search/page": "/search"
+}

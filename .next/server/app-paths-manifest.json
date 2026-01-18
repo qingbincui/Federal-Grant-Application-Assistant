@@ -1,0 +1,13 @@
+{
+  "/api/opportunity/route": "app/api/opportunity/route.js",
+  "/api/search/route": "app/api/search/route.js",
+  "/api/settings/sources/route": "app/api/settings/sources/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/opportunity/[source]/[id]/page": "app/opportunity/[source]/[id]/page.js",
+  "/projects/[id]/evaluate/page": "app/projects/[id]/evaluate/page.js",
+  "/projects/[id]/page": "app/projects/[id]/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/projects/[id]/build/page": "app/projects/[id]/build/page.js",
+  "/search/page": "app/search/page.js"
+}
